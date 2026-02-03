@@ -1,0 +1,130 @@
+.sidebar {
+  width: 360px;
+  background-color: #ffffff;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100vw;
+  }
+  
+  .title {
+    padding: 30px 20px;
+    text-align: center;
+  }
+
+  .groupItem {
+    padding: 10px 20px;
+  }
+
+  .avatar {
+    width: 60px;
+    height: 60px;
+    margin-right: 15px;
+  }
+
+  .groupName {
+    font-size: 20px;
+  }
+
+  .addButton {
+    width: 60px;
+    height: 60px;
+    font-size: 50px;
+    bottom: 20px;
+    right: 20px;
+  }
+}
+
+.title {
+  padding: 40px 30px;
+  font-size: 32px;
+  font-weight: 600;
+  color: #000000;
+  margin: 0;
+  letter-spacing: 0.02em;
+}
+
+.groupsContainer {
+  flex: 1;
+  overflow-y: auto;
+  padding-bottom: 100px;
+}
+
+.groupItem {
+  display: flex;
+  align-items: center;
+  padding: 15px 30px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.groupItem:hover {
+  background-color: #F7F7F7;
+}
+
+.active {
+  background-color: #2F2F2F2B; 
+}
+
+.avatar {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 600;
+  margin-right: 25px;
+  flex-shrink: 0;
+}
+
+.groupName {
+  font-size: 25px;
+  font-weight: 600;
+  color: #000000;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.addButton {
+  position: absolute;
+  bottom: 30px;
+  right: 30px;
+  width: 73px;
+  height: 73px;
+  border-radius: 50%;
+  background-color: #16008B;
+  color: #ffffff;
+  font-size: 60px;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s;
+}
+
+.addButton:hover {
+  transform: scale(1.05);
+}
+
+/* Custom Scrollbar */
+.groupsContainer::-webkit-scrollbar {
+  width: 6px;
+}
+
+.groupsContainer::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 10px;
+}

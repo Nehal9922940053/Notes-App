@@ -1,0 +1,59 @@
+.header {
+  display: flex;
+  align-items: center;
+  padding: 15px 35px;
+  background-color: #001F8B;
+  color: #ffffff;
+  height: 98px;
+  width: 100%;
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 10px 20px;
+    height: 80px;
+    gap: 15px;
+  }
+
+  .avatar {
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+    font-size: 20px;
+  }
+
+  .groupName {
+    font-size: 20px;
+  }
+}
+
+.backButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  margin-right: 10px;
+}
+
+.avatar {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 600;
+  margin-right: 25px;
+  flex-shrink: 0;
+}
+
+.groupName {
+  font-size: 24px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}

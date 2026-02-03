@@ -1,0 +1,35 @@
+.app {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+}
+
+.rightPanel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: #DAE5F5;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  position: relative;
+}
+
+.notesList {
+  display: flex;
+  flex-direction: column;
+  padding: 20px 40px;
+  gap: 20px;
+}
+
+@media (max-width: 768px) {
+  .notesList {
+    padding: 20px;
+  }
+}
